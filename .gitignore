@@ -1,0 +1,8 @@
+__pycache__/
+market.db*
+logs/
+*.log
+.env
+.streamlit/secrets.toml
+.claude/
+.vscode/

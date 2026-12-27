@@ -1,0 +1,24 @@
+[server]
+port = 8501
+headless = true
+enableStaticServing = true
+[browser]
+gatherUsageStats = false
+[client]
+toolbarMode = "minimal"
+[theme]
+base = "light"
+primaryColor = "#3182f6"
+backgroundColor = "#f2f4f6"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#191f28"
+font = "Pretendard"
+baseRadius = "14px"
+[[theme.fontFaces]]
+family = "Pretendard"
+url = "app/static/Pretendard-Regular.ttf"
+weight = 400
+[[theme.fontFaces]]
+family = "Pretendard"
+url = "app/static/Pretendard-Bold.ttf"
+weight = 700
